@@ -1,0 +1,39 @@
+body{
+background-color: rgb(181, 223, 223);
+}
+
+h1{
+    text-align: center;
+    }
+
+    h2{
+    text-align:  right: ;
+    }
+
+
+    button{
+     text-align: center;
+    }
+
+    video{
+width: 300px;
+padding-left: 60ps;
+margin-inline:  30;
+border-radius: 100px;
+
+}
+
+div button{
+    width: 300px;
+margin: right;
+padding-right: 10ps;
+background-color: #1485b6;
+margin-inline:  20;
+padding-right:10;
+border-radius: 10px;
+}
+
+::first-letter{
+   font-size: 30;
+    color: red;
+}
